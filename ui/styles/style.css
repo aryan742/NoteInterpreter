@@ -1,0 +1,38 @@
+.root {
+    -fx-background-color: #0f0f14;
+    -fx-font-family: "Segoe UI", "JetBrains Mono", sans-serif;
+}
+
+.text-field {
+    -fx-background-color: #1c1c24;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #6c5ce7;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8;
+}
+
+.list-view {
+    -fx-background-color: #1c1c24;
+    -fx-control-inner-background: #1c1c24;
+    -fx-text-fill: white;
+    -fx-border-color: #6c5ce7;
+    -fx-border-radius: 6;
+}
+
+.button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #6c5ce7;
+    -fx-border-color: #6c5ce7;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 6 16 6 16;
+    -fx-font-weight: bold;
+}
+
+.button:hover {
+    -fx-background-color: #6c5ce7;
+    -fx-text-fill: black;
+    -fx-effect: dropshadow(gaussian, #6c5ce7, 15, 0.7, 0, 0);
+}
+
